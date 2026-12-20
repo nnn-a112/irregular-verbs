@@ -1,0 +1,1532 @@
+[
+  {
+    "id": "go",
+    "base": "go",
+    "past": "went",
+    "participle": "gone",
+    "meaning": "行く",
+    "pattern": "特殊型",
+    "example": "She went to school yesterday."
+  },
+  {
+    "id": "take",
+    "base": "take",
+    "past": "took",
+    "participle": "taken",
+    "meaning": "取る・連れて行く",
+    "pattern": "-en型",
+    "example": "He took a photo of the mountain."
+  },
+  {
+    "id": "write",
+    "base": "write",
+    "past": "wrote",
+    "participle": "written",
+    "meaning": "書く",
+    "pattern": "-en型",
+    "example": "She wrote a letter to her friend."
+  },
+  {
+    "id": "see",
+    "base": "see",
+    "past": "saw",
+    "participle": "seen",
+    "meaning": "見る",
+    "pattern": "-en型",
+    "example": "I saw a movie last night."
+  },
+  {
+    "id": "bring",
+    "base": "bring",
+    "past": "brought",
+    "participle": "brought",
+    "meaning": "持ってくる",
+    "pattern": "-ought/-aught型",
+    "example": "He brought his lunch to school."
+  },
+  {
+    "id": "eat",
+    "base": "eat",
+    "past": "ate",
+    "participle": "eaten",
+    "meaning": "食べる",
+    "pattern": "-en型",
+    "example": "We ate dinner at seven."
+  },
+  {
+    "id": "speak",
+    "base": "speak",
+    "past": "spoke",
+    "participle": "spoken",
+    "meaning": "話す",
+    "pattern": "-en型",
+    "example": "She spoke English very well."
+  },
+  {
+    "id": "break",
+    "base": "break",
+    "past": "broke",
+    "participle": "broken",
+    "meaning": "壊す・壊れる",
+    "pattern": "-en型",
+    "example": "He broke the window by accident."
+  },
+  {
+    "id": "choose",
+    "base": "choose",
+    "past": "chose",
+    "participle": "chosen",
+    "meaning": "選ぶ",
+    "pattern": "-en型",
+    "example": "She chose the red bag."
+  },
+  {
+    "id": "drive",
+    "base": "drive",
+    "past": "drove",
+    "participle": "driven",
+    "meaning": "運転する",
+    "pattern": "-en型",
+    "example": "My father drove us to the station."
+  },
+  {
+    "id": "begin",
+    "base": "begin",
+    "past": "began",
+    "participle": "begun",
+    "meaning": "始める・始まる",
+    "pattern": "母音変化 i-a-u型",
+    "example": "The class began at nine."
+  },
+  {
+    "id": "swim",
+    "base": "swim",
+    "past": "swam",
+    "participle": "swum",
+    "meaning": "泳ぐ",
+    "pattern": "母音変化 i-a-u型",
+    "example": "He swam across the river."
+  },
+  {
+    "id": "forget",
+    "base": "forget",
+    "past": "forgot",
+    "participle": "forgotten",
+    "meaning": "忘れる",
+    "pattern": "-en型",
+    "example": "I forgot my homework."
+  },
+  {
+    "id": "give",
+    "base": "give",
+    "past": "gave",
+    "participle": "given",
+    "meaning": "与える",
+    "pattern": "-en型",
+    "example": "She gave me a present."
+  },
+  {
+    "id": "know",
+    "base": "know",
+    "past": "knew",
+    "participle": "known",
+    "meaning": "知っている",
+    "pattern": "-en型",
+    "example": "I knew the answer."
+  },
+  {
+    "id": "make",
+    "base": "make",
+    "past": "made",
+    "participle": "made",
+    "meaning": "作る",
+    "pattern": "過去=過去分詞型",
+    "example": "She made a cake for us."
+  },
+  {
+    "id": "find",
+    "base": "find",
+    "past": "found",
+    "participle": "found",
+    "meaning": "見つける",
+    "pattern": "過去=過去分詞型",
+    "example": "He found his lost key."
+  },
+  {
+    "id": "leave",
+    "base": "leave",
+    "past": "left",
+    "participle": "left",
+    "meaning": "去る・残す",
+    "pattern": "過去=過去分詞型",
+    "example": "They left home early."
+  },
+  {
+    "id": "build",
+    "base": "build",
+    "past": "built",
+    "participle": "built",
+    "meaning": "建てる",
+    "pattern": "過去=過去分詞型",
+    "example": "They built a new bridge."
+  },
+  {
+    "id": "feel",
+    "base": "feel",
+    "past": "felt",
+    "participle": "felt",
+    "meaning": "感じる",
+    "pattern": "過去=過去分詞型",
+    "example": "I felt tired after the game."
+  },
+  {
+    "id": "be",
+    "base": "be",
+    "past": "was/were",
+    "participle": "been",
+    "meaning": "〜である・いる",
+    "pattern": "特殊型",
+    "example": "She was at home yesterday."
+  },
+  {
+    "id": "have",
+    "base": "have",
+    "past": "had",
+    "participle": "had",
+    "meaning": "持っている",
+    "pattern": "過去=過去分詞型",
+    "example": "We had a good time."
+  },
+  {
+    "id": "do",
+    "base": "do",
+    "past": "did",
+    "participle": "done",
+    "meaning": "する",
+    "pattern": "特殊型",
+    "example": "He did his best."
+  },
+  {
+    "id": "say",
+    "base": "say",
+    "past": "said",
+    "participle": "said",
+    "meaning": "言う",
+    "pattern": "過去=過去分詞型",
+    "example": "She said hello to me."
+  },
+  {
+    "id": "get",
+    "base": "get",
+    "past": "got",
+    "participle": "gotten",
+    "meaning": "得る・〜になる",
+    "pattern": "-en型",
+    "example": "He got a new bike."
+  },
+  {
+    "id": "come",
+    "base": "come",
+    "past": "came",
+    "participle": "come",
+    "meaning": "来る",
+    "pattern": "原形=過去分詞型",
+    "example": "She came to my house."
+  },
+  {
+    "id": "think",
+    "base": "think",
+    "past": "thought",
+    "participle": "thought",
+    "meaning": "考える・思う",
+    "pattern": "-ought/-aught型",
+    "example": "I thought about the problem."
+  },
+  {
+    "id": "buy",
+    "base": "buy",
+    "past": "bought",
+    "participle": "bought",
+    "meaning": "買う",
+    "pattern": "-ought/-aught型",
+    "example": "She bought a new book."
+  },
+  {
+    "id": "teach",
+    "base": "teach",
+    "past": "taught",
+    "participle": "taught",
+    "meaning": "教える",
+    "pattern": "-ought/-aught型",
+    "example": "He taught us English."
+  },
+  {
+    "id": "catch",
+    "base": "catch",
+    "past": "caught",
+    "participle": "caught",
+    "meaning": "捕まえる",
+    "pattern": "-ought/-aught型",
+    "example": "The cat caught a mouse."
+  },
+  {
+    "id": "sell",
+    "base": "sell",
+    "past": "sold",
+    "participle": "sold",
+    "meaning": "売る",
+    "pattern": "過去=過去分詞型",
+    "example": "They sold their house."
+  },
+  {
+    "id": "tell",
+    "base": "tell",
+    "past": "told",
+    "participle": "told",
+    "meaning": "話す・伝える",
+    "pattern": "過去=過去分詞型",
+    "example": "She told me a story."
+  },
+  {
+    "id": "stand",
+    "base": "stand",
+    "past": "stood",
+    "participle": "stood",
+    "meaning": "立つ",
+    "pattern": "過去=過去分詞型",
+    "example": "He stood by the door."
+  },
+  {
+    "id": "understand",
+    "base": "understand",
+    "past": "understood",
+    "participle": "understood",
+    "meaning": "理解する",
+    "pattern": "過去=過去分詞型",
+    "example": "I understood the question."
+  },
+  {
+    "id": "meet",
+    "base": "meet",
+    "past": "met",
+    "participle": "met",
+    "meaning": "会う",
+    "pattern": "過去=過去分詞型",
+    "example": "We met at the station."
+  },
+  {
+    "id": "keep",
+    "base": "keep",
+    "past": "kept",
+    "participle": "kept",
+    "meaning": "保つ・持ち続ける",
+    "pattern": "過去=過去分詞型",
+    "example": "She kept her promise."
+  },
+  {
+    "id": "sleep",
+    "base": "sleep",
+    "past": "slept",
+    "participle": "slept",
+    "meaning": "眠る",
+    "pattern": "過去=過去分詞型",
+    "example": "He slept for eight hours."
+  },
+  {
+    "id": "spend",
+    "base": "spend",
+    "past": "spent",
+    "participle": "spent",
+    "meaning": "費やす・過ごす",
+    "pattern": "過去=過去分詞型",
+    "example": "We spent the weekend in Kyoto."
+  },
+  {
+    "id": "send",
+    "base": "send",
+    "past": "sent",
+    "participle": "sent",
+    "meaning": "送る",
+    "pattern": "過去=過去分詞型",
+    "example": "She sent an email to her teacher."
+  },
+  {
+    "id": "pay",
+    "base": "pay",
+    "past": "paid",
+    "participle": "paid",
+    "meaning": "支払う",
+    "pattern": "過去=過去分詞型",
+    "example": "He paid for the ticket."
+  },
+  {
+    "id": "sit",
+    "base": "sit",
+    "past": "sat",
+    "participle": "sat",
+    "meaning": "座る",
+    "pattern": "過去=過去分詞型",
+    "example": "She sat next to me."
+  },
+  {
+    "id": "win",
+    "base": "win",
+    "past": "won",
+    "participle": "won",
+    "meaning": "勝つ",
+    "pattern": "過去=過去分詞型",
+    "example": "Our team won the game."
+  },
+  {
+    "id": "lose",
+    "base": "lose",
+    "past": "lost",
+    "participle": "lost",
+    "meaning": "失う・負ける",
+    "pattern": "過去=過去分詞型",
+    "example": "He lost his wallet."
+  },
+  {
+    "id": "read",
+    "base": "read",
+    "past": "read",
+    "participle": "read",
+    "meaning": "読む",
+    "pattern": "同形型",
+    "example": "She read the book in one day."
+  },
+  {
+    "id": "run",
+    "base": "run",
+    "past": "ran",
+    "participle": "run",
+    "meaning": "走る",
+    "pattern": "原形=過去分詞型",
+    "example": "He ran to school."
+  },
+  {
+    "id": "grow",
+    "base": "grow",
+    "past": "grew",
+    "participle": "grown",
+    "meaning": "育つ・育てる",
+    "pattern": "-en型",
+    "example": "The plant grew quickly."
+  },
+  {
+    "id": "fall",
+    "base": "fall",
+    "past": "fell",
+    "participle": "fallen",
+    "meaning": "落ちる・倒れる",
+    "pattern": "-en型",
+    "example": "The leaves fell from the tree."
+  },
+  {
+    "id": "draw",
+    "base": "draw",
+    "past": "drew",
+    "participle": "drawn",
+    "meaning": "描く・引く",
+    "pattern": "-en型",
+    "example": "She drew a picture of a cat."
+  },
+  {
+    "id": "fly",
+    "base": "fly",
+    "past": "flew",
+    "participle": "flown",
+    "meaning": "飛ぶ",
+    "pattern": "-en型",
+    "example": "The bird flew away."
+  },
+  {
+    "id": "wear",
+    "base": "wear",
+    "past": "wore",
+    "participle": "worn",
+    "meaning": "着ている・身につける",
+    "pattern": "-en型",
+    "example": "He wore a blue shirt."
+  },
+  {
+    "id": "throw",
+    "base": "throw",
+    "past": "threw",
+    "participle": "thrown",
+    "meaning": "投げる",
+    "pattern": "-en型",
+    "example": "She threw the ball to me."
+  },
+  {
+    "id": "show",
+    "base": "show",
+    "past": "showed",
+    "participle": "shown",
+    "meaning": "見せる",
+    "pattern": "-en型",
+    "example": "He showed me his photos."
+  },
+  {
+    "id": "hear",
+    "base": "hear",
+    "past": "heard",
+    "participle": "heard",
+    "meaning": "聞く・聞こえる",
+    "pattern": "過去=過去分詞型",
+    "example": "I heard a strange sound."
+  },
+  {
+    "id": "hold",
+    "base": "hold",
+    "past": "held",
+    "participle": "held",
+    "meaning": "持つ・開催する",
+    "pattern": "過去=過去分詞型",
+    "example": "She held the baby in her arms."
+  },
+  {
+    "id": "let",
+    "base": "let",
+    "past": "let",
+    "participle": "let",
+    "meaning": "〜させる・貸す",
+    "pattern": "同形型",
+    "example": "Let me help you."
+  },
+  {
+    "id": "set",
+    "base": "set",
+    "past": "set",
+    "participle": "set",
+    "meaning": "置く・設定する",
+    "pattern": "同形型",
+    "example": "She set the table for dinner."
+  },
+  {
+    "id": "put",
+    "base": "put",
+    "past": "put",
+    "participle": "put",
+    "meaning": "置く",
+    "pattern": "同形型",
+    "example": "He put the book on the desk."
+  },
+  {
+    "id": "cut",
+    "base": "cut",
+    "past": "cut",
+    "participle": "cut",
+    "meaning": "切る",
+    "pattern": "同形型",
+    "example": "She cut the paper in half."
+  },
+  {
+    "id": "hit",
+    "base": "hit",
+    "past": "hit",
+    "participle": "hit",
+    "meaning": "打つ・当たる",
+    "pattern": "同形型",
+    "example": "The ball hit the wall."
+  },
+  {
+    "id": "cost",
+    "base": "cost",
+    "past": "cost",
+    "participle": "cost",
+    "meaning": "費用がかかる",
+    "pattern": "同形型",
+    "example": "The ticket cost ten dollars."
+  },
+  {
+    "id": "hurt",
+    "base": "hurt",
+    "past": "hurt",
+    "participle": "hurt",
+    "meaning": "傷つける・痛む",
+    "pattern": "同形型",
+    "example": "He hurt his leg."
+  },
+  {
+    "id": "shut",
+    "base": "shut",
+    "past": "shut",
+    "participle": "shut",
+    "meaning": "閉める・閉まる",
+    "pattern": "同形型",
+    "example": "She shut the door quietly."
+  },
+  {
+    "id": "sing",
+    "base": "sing",
+    "past": "sang",
+    "participle": "sung",
+    "meaning": "歌う",
+    "pattern": "母音変化 i-a-u型",
+    "example": "They sang a song together."
+  },
+  {
+    "id": "drink",
+    "base": "drink",
+    "past": "drank",
+    "participle": "drunk",
+    "meaning": "飲む",
+    "pattern": "母音変化 i-a-u型",
+    "example": "He drank a glass of water."
+  },
+  {
+    "id": "ring",
+    "base": "ring",
+    "past": "rang",
+    "participle": "rung",
+    "meaning": "鳴る・電話する",
+    "pattern": "母音変化 i-a-u型",
+    "example": "The bell rang at noon."
+  },
+  {
+    "id": "sink",
+    "base": "sink",
+    "past": "sank",
+    "participle": "sunk",
+    "meaning": "沈む",
+    "pattern": "母音変化 i-a-u型",
+    "example": "The ship sank in the storm."
+  },
+  {
+    "id": "become",
+    "base": "become",
+    "past": "became",
+    "participle": "become",
+    "meaning": "〜になる",
+    "pattern": "原形=過去分詞型",
+    "example": "She became a doctor."
+  },
+  {
+    "id": "overcome",
+    "base": "overcome",
+    "past": "overcame",
+    "participle": "overcome",
+    "meaning": "克服する",
+    "pattern": "原形=過去分詞型",
+    "example": "He overcame his fear."
+  },
+  {
+    "id": "ride",
+    "base": "ride",
+    "past": "rode",
+    "participle": "ridden",
+    "meaning": "乗る",
+    "pattern": "-en型",
+    "example": "She rode a horse."
+  },
+  {
+    "id": "rise",
+    "base": "rise",
+    "past": "rose",
+    "participle": "risen",
+    "meaning": "上がる・昇る",
+    "pattern": "-en型",
+    "example": "The sun rose at six."
+  },
+  {
+    "id": "shake",
+    "base": "shake",
+    "past": "shook",
+    "participle": "shaken",
+    "meaning": "振る・揺れる",
+    "pattern": "-en型",
+    "example": "He shook hands with her."
+  },
+  {
+    "id": "steal",
+    "base": "steal",
+    "past": "stole",
+    "participle": "stolen",
+    "meaning": "盗む",
+    "pattern": "-en型",
+    "example": "Someone stole my bike."
+  },
+  {
+    "id": "wake",
+    "base": "wake",
+    "past": "woke",
+    "participle": "woken",
+    "meaning": "目覚める・起こす",
+    "pattern": "-en型",
+    "example": "I woke up early today."
+  },
+  {
+    "id": "freeze",
+    "base": "freeze",
+    "past": "froze",
+    "participle": "frozen",
+    "meaning": "凍る・凍らせる",
+    "pattern": "-en型",
+    "example": "The lake froze in winter."
+  },
+  {
+    "id": "hide",
+    "base": "hide",
+    "past": "hid",
+    "participle": "hidden",
+    "meaning": "隠す・隠れる",
+    "pattern": "-en型",
+    "example": "The cat hid under the bed."
+  },
+  {
+    "id": "bite",
+    "base": "bite",
+    "past": "bit",
+    "participle": "bitten",
+    "meaning": "かむ",
+    "pattern": "-en型",
+    "example": "The dog bit his hand."
+  },
+  {
+    "id": "blow",
+    "base": "blow",
+    "past": "blew",
+    "participle": "blown",
+    "meaning": "吹く",
+    "pattern": "-en型",
+    "example": "The wind blew strongly."
+  },
+  {
+    "id": "forgive",
+    "base": "forgive",
+    "past": "forgave",
+    "participle": "forgiven",
+    "meaning": "許す",
+    "pattern": "-en型",
+    "example": "She forgave his mistake."
+  },
+  {
+    "id": "mistake",
+    "base": "mistake",
+    "past": "mistook",
+    "participle": "mistaken",
+    "meaning": "間違える",
+    "pattern": "-en型",
+    "example": "I mistook him for his brother."
+  },
+  {
+    "id": "arise",
+    "base": "arise",
+    "past": "arose",
+    "participle": "arisen",
+    "meaning": "起こる・生じる",
+    "pattern": "-en型",
+    "example": "A problem arose during the trip."
+  },
+  {
+    "id": "awake",
+    "base": "awake",
+    "past": "awoke",
+    "participle": "awoken",
+    "meaning": "目覚める",
+    "pattern": "-en型",
+    "example": "She awoke at dawn."
+  },
+  {
+    "id": "bear",
+    "base": "bear",
+    "past": "bore",
+    "participle": "borne",
+    "meaning": "耐える・産む",
+    "pattern": "-en型",
+    "example": "He bore the pain bravely."
+  },
+  {
+    "id": "beat",
+    "base": "beat",
+    "past": "beat",
+    "participle": "beaten",
+    "meaning": "打つ・負かす",
+    "pattern": "-en型",
+    "example": "Our team beat theirs."
+  },
+  {
+    "id": "bend",
+    "base": "bend",
+    "past": "bent",
+    "participle": "bent",
+    "meaning": "曲げる・曲がる",
+    "pattern": "過去=過去分詞型",
+    "example": "He bent the wire."
+  },
+  {
+    "id": "bet",
+    "base": "bet",
+    "past": "bet",
+    "participle": "bet",
+    "meaning": "賭ける",
+    "pattern": "同形型",
+    "example": "I bet he will come."
+  },
+  {
+    "id": "bind",
+    "base": "bind",
+    "past": "bound",
+    "participle": "bound",
+    "meaning": "縛る・結ぶ",
+    "pattern": "過去=過去分詞型",
+    "example": "She bound the books together."
+  },
+  {
+    "id": "bleed",
+    "base": "bleed",
+    "past": "bled",
+    "participle": "bled",
+    "meaning": "出血する",
+    "pattern": "過去=過去分詞型",
+    "example": "His nose bled."
+  },
+  {
+    "id": "breed",
+    "base": "breed",
+    "past": "bred",
+    "participle": "bred",
+    "meaning": "繁殖させる・育てる",
+    "pattern": "過去=過去分詞型",
+    "example": "They bred horses on the farm."
+  },
+  {
+    "id": "burst",
+    "base": "burst",
+    "past": "burst",
+    "participle": "burst",
+    "meaning": "破裂する",
+    "pattern": "同形型",
+    "example": "The balloon burst."
+  },
+  {
+    "id": "cast",
+    "base": "cast",
+    "past": "cast",
+    "participle": "cast",
+    "meaning": "投げる・配役する",
+    "pattern": "同形型",
+    "example": "He cast a fishing line."
+  },
+  {
+    "id": "cling",
+    "base": "cling",
+    "past": "clung",
+    "participle": "clung",
+    "meaning": "しがみつく",
+    "pattern": "過去=過去分詞型",
+    "example": "The child clung to her mother."
+  },
+  {
+    "id": "creep",
+    "base": "creep",
+    "past": "crept",
+    "participle": "crept",
+    "meaning": "這う・忍び寄る",
+    "pattern": "過去=過去分詞型",
+    "example": "The cat crept toward the bird."
+  },
+  {
+    "id": "deal",
+    "base": "deal",
+    "past": "dealt",
+    "participle": "dealt",
+    "meaning": "扱う・対処する",
+    "pattern": "過去=過去分詞型",
+    "example": "She dealt with the problem."
+  },
+  {
+    "id": "dig",
+    "base": "dig",
+    "past": "dug",
+    "participle": "dug",
+    "meaning": "掘る",
+    "pattern": "過去=過去分詞型",
+    "example": "He dug a hole in the garden."
+  },
+  {
+    "id": "feed",
+    "base": "feed",
+    "past": "fed",
+    "participle": "fed",
+    "meaning": "餌をやる・食べさせる",
+    "pattern": "過去=過去分詞型",
+    "example": "She fed the dog."
+  },
+  {
+    "id": "fight",
+    "base": "fight",
+    "past": "fought",
+    "participle": "fought",
+    "meaning": "戦う",
+    "pattern": "-ought/-aught型",
+    "example": "They fought for freedom."
+  },
+  {
+    "id": "flee",
+    "base": "flee",
+    "past": "fled",
+    "participle": "fled",
+    "meaning": "逃げる",
+    "pattern": "過去=過去分詞型",
+    "example": "The people fled the city."
+  },
+  {
+    "id": "forbid",
+    "base": "forbid",
+    "past": "forbade",
+    "participle": "forbidden",
+    "meaning": "禁止する",
+    "pattern": "-en型",
+    "example": "The teacher forbade talking in class."
+  },
+  {
+    "id": "hang",
+    "base": "hang",
+    "past": "hung",
+    "participle": "hung",
+    "meaning": "掛ける・ぶら下がる",
+    "pattern": "過去=過去分詞型",
+    "example": "She hung the picture on the wall."
+  },
+  {
+    "id": "kneel",
+    "base": "kneel",
+    "past": "knelt",
+    "participle": "knelt",
+    "meaning": "ひざまずく",
+    "pattern": "過去=過去分詞型",
+    "example": "He knelt by the bed."
+  },
+  {
+    "id": "lay",
+    "base": "lay",
+    "past": "laid",
+    "participle": "laid",
+    "meaning": "横たえる・置く",
+    "pattern": "過去=過去分詞型",
+    "example": "She laid the baby on the bed."
+  },
+  {
+    "id": "lead",
+    "base": "lead",
+    "past": "led",
+    "participle": "led",
+    "meaning": "導く・率いる",
+    "pattern": "過去=過去分詞型",
+    "example": "He led the team to victory."
+  },
+  {
+    "id": "lend",
+    "base": "lend",
+    "past": "lent",
+    "participle": "lent",
+    "meaning": "貸す",
+    "pattern": "過去=過去分詞型",
+    "example": "She lent me her pen."
+  },
+  {
+    "id": "lie",
+    "base": "lie",
+    "past": "lay",
+    "participle": "lain",
+    "meaning": "横になる・ある",
+    "pattern": "-en型",
+    "example": "He lay on the grass."
+  },
+  {
+    "id": "light",
+    "base": "light",
+    "past": "lit",
+    "participle": "lit",
+    "meaning": "火をつける・照らす",
+    "pattern": "過去=過去分詞型",
+    "example": "She lit a candle."
+  },
+  {
+    "id": "mean",
+    "base": "mean",
+    "past": "meant",
+    "participle": "meant",
+    "meaning": "意味する",
+    "pattern": "過去=過去分詞型",
+    "example": "What did he mean?"
+  },
+  {
+    "id": "seek",
+    "base": "seek",
+    "past": "sought",
+    "participle": "sought",
+    "meaning": "探し求める",
+    "pattern": "-ought/-aught型",
+    "example": "They sought a better life."
+  },
+  {
+    "id": "shine",
+    "base": "shine",
+    "past": "shone",
+    "participle": "shone",
+    "meaning": "輝く・照らす",
+    "pattern": "過去=過去分詞型",
+    "example": "The sun shone brightly."
+  },
+  {
+    "id": "shoot",
+    "base": "shoot",
+    "past": "shot",
+    "participle": "shot",
+    "meaning": "撃つ・撮影する",
+    "pattern": "過去=過去分詞型",
+    "example": "He shot a photo of the sunset."
+  },
+  {
+    "id": "shrink",
+    "base": "shrink",
+    "past": "shrank",
+    "participle": "shrunk",
+    "meaning": "縮む",
+    "pattern": "母音変化 i-a-u型",
+    "example": "The shirt shrank in the wash."
+  },
+  {
+    "id": "slide",
+    "base": "slide",
+    "past": "slid",
+    "participle": "slid",
+    "meaning": "滑る",
+    "pattern": "過去=過去分詞型",
+    "example": "The children slid on the ice."
+  },
+  {
+    "id": "sow",
+    "base": "sow",
+    "past": "sowed",
+    "participle": "sown",
+    "meaning": "種をまく",
+    "pattern": "-en型",
+    "example": "They sowed seeds in spring."
+  },
+  {
+    "id": "spin",
+    "base": "spin",
+    "past": "spun",
+    "participle": "spun",
+    "meaning": "回る・紡ぐ",
+    "pattern": "過去=過去分詞型",
+    "example": "The wheel spun fast."
+  },
+  {
+    "id": "spit",
+    "base": "spit",
+    "past": "spat",
+    "participle": "spat",
+    "meaning": "つばを吐く",
+    "pattern": "過去=過去分詞型",
+    "example": "He spat on the ground."
+  },
+  {
+    "id": "split",
+    "base": "split",
+    "past": "split",
+    "participle": "split",
+    "meaning": "割る・分かれる",
+    "pattern": "同形型",
+    "example": "They split the cost."
+  },
+  {
+    "id": "spread",
+    "base": "spread",
+    "past": "spread",
+    "participle": "spread",
+    "meaning": "広げる・広がる",
+    "pattern": "同形型",
+    "example": "The news spread quickly."
+  },
+  {
+    "id": "stick",
+    "base": "stick",
+    "past": "stuck",
+    "participle": "stuck",
+    "meaning": "くっつく・刺す",
+    "pattern": "過去=過去分詞型",
+    "example": "The tape stuck to the wall."
+  },
+  {
+    "id": "sting",
+    "base": "sting",
+    "past": "stung",
+    "participle": "stung",
+    "meaning": "刺す",
+    "pattern": "過去=過去分詞型",
+    "example": "A bee stung him."
+  },
+  {
+    "id": "strike",
+    "base": "strike",
+    "past": "struck",
+    "participle": "struck",
+    "meaning": "打つ・襲う",
+    "pattern": "過去=過去分詞型",
+    "example": "Lightning struck the tree."
+  },
+  {
+    "id": "swear",
+    "base": "swear",
+    "past": "swore",
+    "participle": "sworn",
+    "meaning": "誓う・ののしる",
+    "pattern": "-en型",
+    "example": "She swore to tell the truth."
+  },
+  {
+    "id": "sweep",
+    "base": "sweep",
+    "past": "swept",
+    "participle": "swept",
+    "meaning": "掃く",
+    "pattern": "過去=過去分詞型",
+    "example": "He swept the floor."
+  },
+  {
+    "id": "swing",
+    "base": "swing",
+    "past": "swung",
+    "participle": "swung",
+    "meaning": "揺れる・振る",
+    "pattern": "過去=過去分詞型",
+    "example": "The door swung open."
+  },
+  {
+    "id": "tear",
+    "base": "tear",
+    "past": "tore",
+    "participle": "torn",
+    "meaning": "破る・引き裂く",
+    "pattern": "-en型",
+    "example": "She tore the paper."
+  },
+  {
+    "id": "weep",
+    "base": "weep",
+    "past": "wept",
+    "participle": "wept",
+    "meaning": "泣く",
+    "pattern": "過去=過去分詞型",
+    "example": "The child wept."
+  },
+  {
+    "id": "wind",
+    "base": "wind",
+    "past": "wound",
+    "participle": "wound",
+    "meaning": "巻く",
+    "pattern": "過去=過去分詞型",
+    "example": "He wound the string around the box."
+  },
+  {
+    "id": "withdraw",
+    "base": "withdraw",
+    "past": "withdrew",
+    "participle": "withdrawn",
+    "meaning": "引き出す・撤回する",
+    "pattern": "-en型",
+    "example": "She withdrew money from the bank."
+  },
+  {
+    "id": "undergo",
+    "base": "undergo",
+    "past": "underwent",
+    "participle": "undergone",
+    "meaning": "経験する・受ける",
+    "pattern": "特殊型",
+    "example": "He underwent surgery."
+  },
+  {
+    "id": "foresee",
+    "base": "foresee",
+    "past": "foresaw",
+    "participle": "foreseen",
+    "meaning": "予見する",
+    "pattern": "-en型",
+    "example": "No one foresaw the result."
+  },
+  {
+    "id": "broadcast",
+    "base": "broadcast",
+    "past": "broadcast",
+    "participle": "broadcast",
+    "meaning": "放送する",
+    "pattern": "同形型",
+    "example": "The game was broadcast live."
+  },
+  {
+    "id": "forecast",
+    "base": "forecast",
+    "past": "forecast",
+    "participle": "forecast",
+    "meaning": "予報する",
+    "pattern": "同形型",
+    "example": "They forecast rain tomorrow."
+  },
+  {
+    "id": "input",
+    "base": "input",
+    "past": "input",
+    "participle": "input",
+    "meaning": "入力する",
+    "pattern": "同形型",
+    "example": "She input the data."
+  },
+  {
+    "id": "output",
+    "base": "output",
+    "past": "output",
+    "participle": "output",
+    "meaning": "出力する",
+    "pattern": "同形型",
+    "example": "The machine output the results."
+  },
+  {
+    "id": "quit",
+    "base": "quit",
+    "past": "quit",
+    "participle": "quit",
+    "meaning": "やめる",
+    "pattern": "同形型",
+    "example": "He quit his job."
+  },
+  {
+    "id": "rid",
+    "base": "rid",
+    "past": "rid",
+    "participle": "rid",
+    "meaning": "取り除く",
+    "pattern": "同形型",
+    "example": "They rid the house of mice."
+  },
+  {
+    "id": "shed",
+    "base": "shed",
+    "past": "shed",
+    "participle": "shed",
+    "meaning": "落とす・流す",
+    "pattern": "同形型",
+    "example": "The tree shed its leaves."
+  },
+  {
+    "id": "thrust",
+    "base": "thrust",
+    "past": "thrust",
+    "participle": "thrust",
+    "meaning": "突く・押し込む",
+    "pattern": "同形型",
+    "example": "He thrust his hands into his pockets."
+  },
+  {
+    "id": "upset",
+    "base": "upset",
+    "past": "upset",
+    "participle": "upset",
+    "meaning": "動揺させる・ひっくり返す",
+    "pattern": "同形型",
+    "example": "The news upset her."
+  },
+  {
+    "id": "withstand",
+    "base": "withstand",
+    "past": "withstood",
+    "participle": "withstood",
+    "meaning": "耐える・抵抗する",
+    "pattern": "過去=過去分詞型",
+    "example": "The bridge withstood the storm."
+  },
+  {
+    "id": "grind",
+    "base": "grind",
+    "past": "ground",
+    "participle": "ground",
+    "meaning": "挽く・研ぐ",
+    "pattern": "過去=過去分詞型",
+    "example": "She ground the coffee beans."
+  },
+  {
+    "id": "strive",
+    "base": "strive",
+    "past": "strove",
+    "participle": "striven",
+    "meaning": "努力する",
+    "pattern": "-en型",
+    "example": "He strove to succeed."
+  },
+  {
+    "id": "tread",
+    "base": "tread",
+    "past": "trod",
+    "participle": "trodden",
+    "meaning": "踏む・歩く",
+    "pattern": "-en型",
+    "example": "She trod carefully on the ice."
+  },
+  {
+    "id": "weave",
+    "base": "weave",
+    "past": "wove",
+    "participle": "woven",
+    "meaning": "織る",
+    "pattern": "-en型",
+    "example": "They wove cloth by hand."
+  },
+  {
+    "id": "slay",
+    "base": "slay",
+    "past": "slew",
+    "participle": "slain",
+    "meaning": "殺す（文語）",
+    "pattern": "-en型",
+    "example": "The knight slew the dragon."
+  },
+  {
+    "id": "smite",
+    "base": "smite",
+    "past": "smote",
+    "participle": "smitten",
+    "meaning": "打つ（文語）",
+    "pattern": "-en型",
+    "example": "He was smitten with her."
+  },
+  {
+    "id": "spring",
+    "base": "spring",
+    "past": "sprang",
+    "participle": "sprung",
+    "meaning": "跳ぶ・湧き出る",
+    "pattern": "母音変化 i-a-u型",
+    "example": "The cat sprang onto the table."
+  },
+  {
+    "id": "stink",
+    "base": "stink",
+    "past": "stank",
+    "participle": "stunk",
+    "meaning": "悪臭がする",
+    "pattern": "母音変化 i-a-u型",
+    "example": "The garbage stank."
+  },
+  {
+    "id": "undertake",
+    "base": "undertake",
+    "past": "undertook",
+    "participle": "undertaken",
+    "meaning": "引き受ける",
+    "pattern": "-en型",
+    "example": "She undertook the project."
+  },
+  {
+    "id": "forsake",
+    "base": "forsake",
+    "past": "forsook",
+    "participle": "forsaken",
+    "meaning": "見捨てる",
+    "pattern": "-en型",
+    "example": "He forsook his old habits."
+  },
+  {
+    "id": "behold",
+    "base": "behold",
+    "past": "beheld",
+    "participle": "beheld",
+    "meaning": "見る（文語）",
+    "pattern": "過去=過去分詞型",
+    "example": "They beheld a beautiful sight."
+  },
+  {
+    "id": "abide",
+    "base": "abide",
+    "past": "abode",
+    "participle": "abode",
+    "meaning": "とどまる・従う",
+    "pattern": "過去=過去分詞型",
+    "example": "We must abide by the rules."
+  },
+  {
+    "id": "cmp-good",
+    "base": "good",
+    "past": "better",
+    "participle": "best",
+    "meaning": "良い",
+    "pattern": "比較級・最上級（不規則）",
+    "example": "This book is better than that one."
+  },
+  {
+    "id": "cmp-bad",
+    "base": "bad",
+    "past": "worse",
+    "participle": "worst",
+    "meaning": "悪い",
+    "pattern": "比較級・最上級（不規則）",
+    "example": "Today is worse than yesterday."
+  },
+  {
+    "id": "cmp-many",
+    "base": "many",
+    "past": "more",
+    "participle": "most",
+    "meaning": "多くの（数）",
+    "pattern": "比較級・最上級（不規則）",
+    "example": "More students came this year."
+  },
+  {
+    "id": "cmp-much",
+    "base": "much",
+    "past": "more",
+    "participle": "most",
+    "meaning": "多くの（量）",
+    "pattern": "比較級・最上級（不規則）",
+    "example": "She has more time now."
+  },
+  {
+    "id": "cmp-little",
+    "base": "little",
+    "past": "less",
+    "participle": "least",
+    "meaning": "ほとんどない・少ない",
+    "pattern": "比較級・最上級（不規則）",
+    "example": "He has less money than me."
+  },
+  {
+    "id": "cmp-far",
+    "base": "far",
+    "past": "farther/further",
+    "participle": "farthest/furthest",
+    "meaning": "遠い",
+    "pattern": "比較級・最上級（不規則）",
+    "example": "The station is farther than I thought."
+  },
+  {
+    "id": "cmp-well",
+    "base": "well",
+    "past": "better",
+    "participle": "best",
+    "meaning": "上手に・健康で",
+    "pattern": "比較級・最上級（不規則）",
+    "example": "She sings better than before."
+  },
+  {
+    "id": "cmp-old",
+    "base": "old",
+    "past": "older/elder",
+    "participle": "oldest/eldest",
+    "meaning": "年をとった・古い",
+    "pattern": "比較級・最上級（不規則）",
+    "example": "He is older than his sister."
+  },
+  {
+    "id": "cmp-late",
+    "base": "late",
+    "past": "later/latter",
+    "participle": "latest/last",
+    "meaning": "遅い・後ろの",
+    "pattern": "比較級・最上級（不規則）",
+    "example": "This is the latest news."
+  },
+  {
+    "id": "cmp-near",
+    "base": "near",
+    "past": "nearer",
+    "participle": "nearest/next",
+    "meaning": "近い",
+    "pattern": "比較級・最上級（不規則）",
+    "example": "The nearest station is over there."
+  },
+  {
+    "id": "cmp-ill",
+    "base": "ill",
+    "past": "worse",
+    "participle": "worst",
+    "meaning": "病気の・悪い",
+    "pattern": "比較級・最上級（不規則）",
+    "example": "He feels worse today."
+  },
+  {
+    "id": "cmp-badly",
+    "base": "badly",
+    "past": "worse",
+    "participle": "worst",
+    "meaning": "ひどく・下手に",
+    "pattern": "比較級・最上級（不規則）",
+    "example": "She played worse than usual."
+  },
+  {
+    "id": "cmp-evil",
+    "base": "evil",
+    "past": "worse",
+    "participle": "worst",
+    "meaning": "邪悪な",
+    "pattern": "比較級・最上級（不規則）",
+    "example": "That was the worst choice."
+  },
+  {
+    "id": "cmp-up",
+    "base": "up",
+    "past": "upper",
+    "participle": "uppermost",
+    "meaning": "上の",
+    "pattern": "比較級・最上級（不規則）",
+    "example": "The upper floor is quieter."
+  },
+  {
+    "id": "cmp-in",
+    "base": "in",
+    "past": "inner",
+    "participle": "innermost",
+    "meaning": "内の",
+    "pattern": "比較級・最上級（不規則）",
+    "example": "He shared his innermost thoughts."
+  },
+  {
+    "id": "cmp-out",
+    "base": "out",
+    "past": "outer",
+    "participle": "outermost",
+    "meaning": "外の",
+    "pattern": "比較級・最上級（不規則）",
+    "example": "The outermost layer is thin."
+  },
+  {
+    "id": "cmp-fore",
+    "base": "fore",
+    "past": "former",
+    "participle": "foremost",
+    "meaning": "前の",
+    "pattern": "比較級・最上級（不規則）",
+    "example": "She is the foremost expert in the field."
+  },
+  {
+    "id": "cmp-hind",
+    "base": "hind",
+    "past": "hinder",
+    "participle": "hindmost",
+    "meaning": "後ろの",
+    "pattern": "比較級・最上級（不規則）",
+    "example": "The hindmost runner finished last."
+  },
+  {
+    "id": "cmp-nigh",
+    "base": "nigh",
+    "past": "nearer",
+    "participle": "next",
+    "meaning": "近い（古風）",
+    "pattern": "比較級・最上級（不規則）",
+    "example": "The next town is near."
+  },
+  {
+    "id": "cmp-forth",
+    "base": "forth",
+    "past": "further",
+    "participle": "furthest",
+    "meaning": "前へ・先へ",
+    "pattern": "比較級・最上級（不規則）",
+    "example": "We need further discussion."
+  }
+]
