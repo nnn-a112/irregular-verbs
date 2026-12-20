@@ -14,12 +14,13 @@ function load(): Record<string, CardState> {
 export default function App() {
   const [states, setStates] = useState<Record<string, CardState>>(load)
   const [quota, setQuota] = useState(() => Number(localStorage.getItem(QUOTA_KEY) || 15))
-  const [queue, setQueue] = useState<{ card: Card; isNew: boolean }[] | null>(null)
+  const [queue, setQueue] = useState<{ card: Card; isNew: boolean; practice?: boolean }[] | null>(null)
   const [idx, setIdx] = useState(0)
   const [revealed, setRevealed] = useState(false)
   const [done, setDone] = useState(0)
   const [correct, setCorrect] = useState(0)
   const [filter, setFilter] = useState('すべて')
+  const [lastQueue, setLastQueue] = useState<{ card: Card; isNew: boolean; practice?: boolean }[]>([])
 
   const now = Date.now()
   const startOfDay = new Date(); startOfDay.setHours(0, 0, 0, 0)
@@ -36,13 +37,23 @@ export default function App() {
   function start() {
     const rev = [...reviews].sort(() => Math.random() - 0.5).slice(0, 200).map(card => ({ card, isNew: false }))
     const fresh = unlearned.slice(0, newToday).map(card => ({ card, isNew: true }))
-    setQueue([...rev, ...fresh]); setIdx(0); setRevealed(false); setDone(0); setCorrect(0)
+    const q=[...rev, ...fresh]; setQueue(q); setLastQueue(q); setIdx(0); setRevealed(false); setDone(0); setCorrect(0)
+  }
+  function practice() {
+    const learned = cards.filter(c => states[c.id]?.introduced)
+    const pool = (learned.length ? learned : cards.slice(0, quota)).map(card => ({ card, isNew: false, practice: true }))
+    const q = [...pool].sort(() => Math.random() - 0.5)
+    setQueue(q); setLastQueue(q); setIdx(0); setRevealed(false); setDone(0); setCorrect(0)
+  }
+  function repeat() {
+    const q = lastQueue.map(item => ({ ...item, practice: true })).sort(() => Math.random() - 0.5)
+    setQueue(q); setIdx(0); setRevealed(false); setDone(0); setCorrect(0)
   }
   function grade(g: Grade) {
     if (!queue) return
-    const { card, isNew } = queue[idx]
+    const { card, isNew, practice: isPractice } = queue[idx]
     const st = states[card.id] ?? newState()
-    save({ ...states, [card.id]: applyGrade(st, g, isNew) })
+    if (!isPractice) save({ ...states, [card.id]: applyGrade(st, g, isNew) })
     setDone(d => d + 1); if (g >= 2) setCorrect(c => c + 1)
     if (g === 0 && idx + 1 < queue.length) {
       const q = [...queue]; q.splice(Math.min(idx + 6, q.length), 0, queue[idx]); setQueue(q)
@@ -56,7 +67,7 @@ export default function App() {
         <div className="mx-auto max-w-md rounded-3xl bg-white p-8 shadow text-center">
           <h1 className="text-2xl font-bold">おつかれさまでした</h1>
           <p className="mt-4">{done}問中 {correct}問を思い出せました（{done ? Math.round(correct / done * 100) : 0}%）</p>
-          <button className="mt-6 w-full rounded-xl bg-indigo-600 py-3 font-bold text-white" onClick={() => setQueue(null)}>ホームへ</button>
+          <button className="mt-6 w-full rounded-xl bg-indigo-600 py-3 font-bold text-white" onClick={repeat}>もう一度同じ問題を繰り返す</button><button className="mt-3 w-full rounded-xl bg-slate-100 py-3 font-bold" onClick={() => setQueue(null)}>ホームへ</button>
         </div>
       </main>
     )
@@ -107,6 +118,7 @@ export default function App() {
               onChange={e => { const v = Number(e.target.value); setQuota(v); localStorage.setItem(QUOTA_KEY, String(v)) }} /> 語
           </label>
           <button disabled={reviews.length + newToday === 0} className="mt-5 w-full rounded-xl bg-indigo-600 py-4 font-bold text-white disabled:bg-slate-300" onClick={start}>今日の学習を始める</button>
+          <button className="mt-3 w-full rounded-xl bg-slate-100 py-3 font-bold" onClick={practice}>一度やった単語を繰り返す</button>
           <p className="mt-3 text-sm text-slate-500">夜に学習すると、睡眠中に記憶が整理されて定着しやすくなります。</p>
         </section>
         <section className="mt-6 rounded-3xl bg-white p-6 shadow">
