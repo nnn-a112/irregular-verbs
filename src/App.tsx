@@ -11,6 +11,49 @@ function load(): Record<string, CardState> {
   try { return JSON.parse(localStorage.getItem(KEY) || '{}') } catch { return {} }
 }
 
+// つづりだけでは読み方が決まらない形は、同音の語・読みやすいつづりで読み上げる
+const SPEECH_OVERRIDES: Record<string, string> = {
+  'read:past': 'red',
+  'read:participle': 'red',
+  'wind:base': 'wined',
+  'wind:past': 'wownd',
+  'wind:participle': 'wownd',
+  'lead:base': 'leed',
+  'tear:base': 'tare',
+  'sow:base': 'so',
+}
+
+function speechForm(card: Card, form: 'base' | 'past' | 'participle'): string {
+  return SPEECH_OVERRIDES[`${card.id}:${form}`] ?? card[form].replaceAll('/', ', ')
+}
+
+function speak(text: string) {
+  try {
+    if (!('speechSynthesis' in window)) return
+    window.speechSynthesis.cancel()
+    const u = new SpeechSynthesisUtterance(text)
+    u.lang = 'en-US'
+    u.rate = 0.85
+    const voice = window.speechSynthesis.getVoices().find(v => v.lang.startsWith('en'))
+    if (voice) u.voice = voice
+    window.speechSynthesis.speak(u)
+  } catch { /* 読み上げできない環境では何もしない */ }
+}
+
+function speakForms(card: Card) {
+  speak(`${speechForm(card, 'base')}. ${speechForm(card, 'past')}. ${speechForm(card, 'participle')}.`)
+}
+
+function SpeakButton({ label, onSpeak }: { label: string; onSpeak: () => void }) {
+  if (!('speechSynthesis' in window)) return null
+  return (
+    <button type="button" aria-label={label} title={label} onClick={onSpeak}
+      className="rounded-full bg-indigo-50 px-3 py-1 text-sm font-bold text-indigo-700 hover:bg-indigo-100">
+      🔊 {label}
+    </button>
+  )
+}
+
 export default function App() {
   const [states, setStates] = useState<Record<string, CardState>>(load)
   const [quota, setQuota] = useState(() => Number(localStorage.getItem(QUOTA_KEY) || 15))
@@ -51,6 +94,7 @@ export default function App() {
   }
   function grade(g: Grade) {
     if (!queue) return
+    try { window.speechSynthesis?.cancel() } catch { /* ignore */ }
     const { card, isNew, practice: isPractice } = queue[idx]
     const st = states[card.id] ?? newState()
     if (!isPractice) save({ ...states, [card.id]: applyGrade(st, g, isNew) })
@@ -82,11 +126,14 @@ export default function App() {
             <p className="text-sm text-indigo-600">{card.pattern}</p>
             <h1 className="mt-2 text-5xl font-bold">{card.base}</h1>
             <p className="mt-2 text-slate-500">{card.meaning}</p>
+            <div className="mt-3"><SpeakButton label="発音を聞く" onSpeak={() => speak(speechForm(card, 'base'))} /></div>
             <p className="mt-6 text-slate-600">{isCmp ? '比較級と最上級を声に出してみましょう' : '過去形と過去分詞を声に出してみましょう'}</p>
             {revealed ? (
               <>
                 <p className="mt-6 text-3xl font-bold">{card.base} – {card.past} – {card.participle}</p>
+                <div className="mt-3"><SpeakButton label="3つの形を聞く" onSpeak={() => speakForms(card)} /></div>
                 <p className="mt-4 text-slate-600">{card.example}</p>
+                <div className="mt-2"><SpeakButton label="例文を聞く" onSpeak={() => speak(card.example)} /></div>
                 <div className="mt-8 grid grid-cols-4 gap-2">
                   {(['忘れた', '曖昧', '思い出せた', '簡単'] as const).map((label, g) => (
                     <button key={label} onClick={() => grade(g as Grade)} className="rounded-xl bg-slate-100 py-3 text-sm font-bold hover:bg-indigo-100">
@@ -128,7 +175,7 @@ export default function App() {
           </select>
           <ul className="mt-3 divide-y text-sm">
             {cards.filter(c => filter === 'すべて' || c.pattern === filter).map(c => (
-              <li key={c.id} className="py-2"><b>{c.base} – {c.past} – {c.participle}</b> <span className="text-slate-500">{c.meaning}・{c.pattern}</span></li>
+              <li key={c.id} className="flex items-center justify-between gap-2 py-2"><span><b>{c.base} – {c.past} – {c.participle}</b> <span className="text-slate-500">{c.meaning}・{c.pattern}</span></span><SpeakButton label="聞く" onSpeak={() => speakForms(c)} /></li>
             ))}
           </ul>
         </section>
